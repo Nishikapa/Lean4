@@ -27,6 +27,7 @@ lake exe lean4       # Main.lean の main を実行（"Hello!" を表示）
 | [Logic/](Logic/) | 命題論理（[PropLogic.lean](Logic/PropLogic.lean)）と述語論理（[PredLogic.lean](Logic/PredLogic.lean)）の練習 |
 | [FirstProof/](FirstProof/) | 自作の自然数 `MyNat` の定義（[NaturalNumber.lean](FirstProof/NaturalNumber.lean)） |
 | [NatCommMonoid/](NatCommMonoid/) | `MyNat` を題材にした帰納法・型クラス・`simp`・`ac_rfl` などの演習 |
+| [Relativity/](Relativity/) | Mathlib を使った特殊相対論（1+1次元）の形式化。間隔の不変性・時間の遅れ・速度合成則（[SpecialRelativity.lean](Relativity/SpecialRelativity.lean)） |
 | [Main.lean](Main.lean) | 実行エントリポイント |
 | [Lean4.lean](Lean4.lean) | ライブラリのルートモジュール |
 
